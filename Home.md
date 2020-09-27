@@ -8,7 +8,7 @@ I have tested my Galaxy Book 10.6.
 Feedback is most welcome.
 
 # How to use
-1. Download [GeolocationTCP-r9.exe](https://bitbucket.org/petrsimon/geolocationtcp/downloads/GeolocationTCP-r9.exe). You might also need [GeolocationTCP.exe.config](https://bitbucket.org/petrsimon/geolocationtcp/downloads/GeolocationTCP.exe.config). Place it in the same directory as `GeolocationTCP-r9.exe`. Start the program.
+1. Download [GeolocationTCP-r9.exe](https://github.com/floviolleau/geolocation-tcp/releases/download/v0.9/GeolocationTCP-r9.exe). You might also need [GeolocationTCP.exe.config](https://github.com/floviolleau/geolocation-tcp/releases/download/v0.9/GeolocationTCP.exe.config). Place it in the same directory as `GeolocationTCP-r9.exe`. Start the program.
 2. Open OpenCPN, go to Options > Connections and create new Network connection with Adress 127.0.0.1 and DataPort 15555.
 
 ## Note
@@ -23,4 +23,4 @@ See [Using Windows 8* WinRT API from desktop applications](http://software.intel
 # Credits
 1. [edrazy](http://www.codeproject.com/Articles/13232/A-very-basic-TCP-server-written-in-C)
 2. [kalmangabriel](http://forum.gpsgate.com/topic.asp?TOPIC_ID=13491)
-3. [Petr Simon <petr.simon[at]gmail.com>](Petr Simon <petr.simon[at]gmail.com>)
+3. [Petr Simon](mailto:petr.simon@gmail.com)
